@@ -330,10 +330,12 @@
   resolved "https://registry.yarnpkg.com/@webgpu/types/-/types-0.1.67.tgz#235916a49d8e5b87c6a20896fbce689a0f42245e"
   integrity sha512-uk53+2ECGUkWoDFez/hymwpRfdgdIn6y1ref70fEecGMe5607f4sozNFgBk0oxlr7j2CRGWBEc3IBYMmFdGGTQ==
 
-"@zip.js/zip.js@^2.8.15":
-  version "2.8.15"
-  resolved "https://registry.yarnpkg.com/@zip.js/zip.js/-/zip.js-2.8.15.tgz#2b45b4adc4c1d5717187b66bc014d8912176abf9"
-  integrity sha512-HZKJLFe4eGVgCe9J87PnijY7T1Zn638bEHS+Fm/ygHZozRpefzWcOYfPaP52S8pqk9g4xN3+LzMDl3Lv9dLglA==
+"@zip.js/zip.js@^2.8.18":
+  version "2.8.18"
+  resolved "https://registry.yarnpkg.com/@zip.js/zip.js/-/zip.js-2.8.18.tgz#e6456f101ab57f22f2e27eec9647128710ba3a39"
+  integrity sha512-sCs5DpNyFVcckh789zZHa+7vk5XBmzCOjyCcfVp1Ozehq6kDCqgHimZReZTzcYJHJiNmN1vN9xHNT0N3S8SIcw==
+  dependencies:
+    web-worker "^1.5.0"
 
 acorn@8.15.0:
   version "8.15.0"
@@ -1235,6 +1237,11 @@ vite@^7.3.1:
     tinyglobby "^0.2.15"
   optionalDependencies:
     fsevents "~2.3.3"
+
+web-worker@^1.5.0:
+  version "1.5.0"
+  resolved "https://registry.yarnpkg.com/web-worker/-/web-worker-1.5.0.tgz#71b2b0fbcc4293e8f0aa4f6b8a3ffebff733dcc5"
+  integrity sha512-RiMReJrTAiA+mBjGONMnjVDP2u3p9R1vkcGz6gDIrOMT3oGuYwX2WRMYI9ipkphSuE5XKEhydbhNEJh4NY9mlw==
 
 when-exit@^2.1.4:
   version "2.1.5"
