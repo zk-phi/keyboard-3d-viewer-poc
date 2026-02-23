@@ -10,7 +10,7 @@
     "update-models": "node --env-file=.env ./update_models.js"
   },
   "devDependencies": {
-    "@types/three": "^0.181.0",
+    "@types/three": "^0.183.1",
     "gltfpack": "^1.0.0",
     "typescript": "~5.9.3",
     "vite": "^7.3.1",
@@ -18,6 +18,6 @@
   },
   "dependencies": {
     "@zip.js/zip.js": "^2.8.15",
-    "three": "^0.181.2"
+    "three": "^0.183.1"
   }
 }
