@@ -330,10 +330,10 @@
   resolved "https://registry.yarnpkg.com/@webgpu/types/-/types-0.1.67.tgz#235916a49d8e5b87c6a20896fbce689a0f42245e"
   integrity sha512-uk53+2ECGUkWoDFez/hymwpRfdgdIn6y1ref70fEecGMe5607f4sozNFgBk0oxlr7j2CRGWBEc3IBYMmFdGGTQ==
 
-"@zip.js/zip.js@^2.8.15":
-  version "2.8.15"
-  resolved "https://registry.yarnpkg.com/@zip.js/zip.js/-/zip.js-2.8.15.tgz#2b45b4adc4c1d5717187b66bc014d8912176abf9"
-  integrity sha512-HZKJLFe4eGVgCe9J87PnijY7T1Zn638bEHS+Fm/ygHZozRpefzWcOYfPaP52S8pqk9g4xN3+LzMDl3Lv9dLglA==
+"@zip.js/zip.js@^2.8.23":
+  version "2.8.23"
+  resolved "https://registry.yarnpkg.com/@zip.js/zip.js/-/zip.js-2.8.23.tgz#3698f0adfb5174a1eef10fda0e3e76427e5b62bc"
+  integrity sha512-RB+RLnxPJFPrGvQ9rgO+4JOcsob6lD32OcF0QE0yg24oeW9q8KnTTNlugcDaIveEcCbclobJcZP+fLQ++sH0bw==
 
 acorn@8.15.0:
   version "8.15.0"
